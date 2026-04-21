@@ -1,0 +1,306 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+*:root{
+    ---color1:#db6014;
+    ---color2:#ffffff;
+    ---color3:#103d60;
+    ---textcolor:#373737;
+}
+
+
+body{
+background-color: #f1f1f1;
+
+} 
+
+nav{
+
+    width: 100;
+    height: 50px;
+    background-color: var(---color2);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: var(---textcolor);
+    font-size: 20px;
+    font-family: sans-serif;
+
+}
+nav ul li a:hover{
+   
+    color: var(---color1);
+    transition: 0.5s;
+ 
+
+}
+
+nav .logo img{
+    width: 60px;
+    height: auto;
+}
+
+
+nav .btn-contact{
+
+    border: 1px solid;
+    background-color: var(---color1);
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    border-top-right-radius:0 ;
+}
+
+
+
+nav .btn-contact:hover{
+
+    border: 1px solid var(---color1);
+    background-color: var(---color2);
+    color: var(---color1);
+    transition: 0.6s;
+
+}
+
+
+nav .menu{
+
+    display: none;
+}
+
+
+
+
+header .right-col img{
+    width: 670px;
+    height: auto;
+}
+
+header{
+      width: 100%;
+      height: 800px;
+      background-color: #fff;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      margin-top: 10px;
+}   
+
+header .left-col h1{
+       color: var(---textcolor);
+       font-size: 80px;
+       font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header .left-col p{
+       color: var(---textcolor);
+       font-size: 30px;
+      margin-top: 15px;            
+
+
+}
+
+
+header .btn-getnow{
+
+    padding: 15px 30px;
+    border: 1px solid #fff;
+    background-color: var(---color1);
+    border-radius: 30px;
+    border-top-right-radius: 0;
+    color: #fff;
+    font-size: 18px;
+    margin-top: 10px;
+
+}
+
+header .btn-getnow:hover{
+ border: 1px solid var(---color1);
+    background-color: var(---color2);
+    color: var(---color1);
+    transition: 0.6s;
+
+   
+
+}
+
+header .left-col span{
+ color: #db6014;
+
+}
+
+.line{
+    width: 200px;
+    height: 7px;
+    background-color:#db6014;
+    border-radius: 30px;
+    margin-top: 10px;
+}
+.line:hover{
+   
+    background-color: #a0450d;
+    transition: 0.7s;
+
+}
+
+
+
+.about{
+
+width: 100;
+height: 400px;
+background-color: #fff;
+margin-top: 10px;
+display:flex;
+justify-content: center ;
+
+}
+
+.about .left-col img{
+
+width: 400px;
+
+
+}
+
+
+.about .left-col, .right-col{
+
+    width: 35%;
+}
+
+
+.about .right-col h2{
+    margin: 50px 50px;
+    font-size: 30px;
+    color: var(---textcolor);
+    font-family: sans-serif;
+}
+.about .right-col  p{
+    margin: 50px 50px;
+    font-size: 20px;
+    color: var(---textcolor);
+    font-family: sans-serif;
+    padding: 10px 0;
+}
+
+
+
+
+.about .right-col .readmore{
+
+    padding: 8px 15px;
+    background-color: var(---color1);
+    border-radius: 20px;
+    margin: 0 50px;
+    color:#fff ;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sans-serif;
+      border: 1px solid var(---color2);
+
+}
+
+.about .right-col .readmore:hover{
+
+   background-color: #fff;
+   color: #db6014;
+   border: 1px solid var(---color1);
+   transition: 0.6s;
+
+}
+.ourtour{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    color: var(---textcolor);
+    margin-top: 20px;
+    
+}
+
+.tour{
+    width: 100%;
+height: 400px;background-color: var(---color2);
+display: flex;
+justify-content: center; 
+gap: 30px;
+
+}
+
+.tour .card1{
+    border-radius: 10px;
+width: 300px;
+height: 350;
+background-color: #fff;
+box-shadow: 0px 2px 4px rgb(0, 0, 0, 0.3);
+overflow: hidden;
+margin-top: 10px;
+transition: transform 1s ease;
+
+}
+.tour .card1:hover{
+  transform: scale(1.02);
+
+}
+
+.tour .card1 img{
+
+
+ width: 100%;
+    height: 200px;
+
+}
+
+
+.tour .card1 h2{
+
+color: var(---textcolor);
+font-size: 26px;
+font-family: Arial, Helvetica, sans-serif;
+margin: 10px;
+}
+.tour .card1 p{
+
+color: var(---textcolor);
+font-size: 18px;
+font-family: Arial, Helvetica, sans-serif;
+margin: 10px;
+}
+
+.tour .card1 .booknow{
+padding: 10px 15px;
+background-color: var(---color1);
+border: 1px solid #fff;
+border-radius: 10px;
+text-decoration: none;
+color: #fff;
+font-family: Arial, Helvetica, sans-serif;
+display: inline-block;
+margin: 12px 10px;
+
+}
+.tour .card1 .booknow:hover{
+    background-color: var(---color2);
+    border: 1px solid var(---color1);
+    color: var(---color);
+    transition: 0.5s;
+
+
+}
+
